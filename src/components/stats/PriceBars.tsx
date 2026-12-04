@@ -29,7 +29,7 @@ export default function PriceBars({ rows }: { rows: PriceRow[] }) {
                 onClick={() => setOpen(isOpen ? null : r.id)}
                 className={`grid min-h-[30px] w-full grid-cols-[minmax(0,8.5rem)_minmax(0,1fr)_auto] items-center gap-2.5 rounded-lg px-1 text-left text-[13px] ${isOpen ? "bg-[#F6F6F3]" : ""}`}
               >
-                <span className="truncate font-bold">{r.name}</span>
+                <span className="break-words font-bold leading-tight">{r.name}</span>
                 <span className="h-2.5 rounded-r bg-[#1BAF7A]" style={{ width: `${Math.max((r.perYear / max) * 100, 2)}%` }} />
                 <span className="flex items-center justify-end gap-1.5 font-bold">
                   {r.pct !== null && r.pct > 0.5 && (

@@ -51,7 +51,7 @@ export default function IndexLines({
             <div key={s.key} className="flex items-center justify-between gap-2">
               <span className="flex min-w-0 items-center gap-1.5 text-muted">
                 <i className="h-2.5 w-2.5 flex-none rounded-sm" style={{ background: s.color }} />
-                <span className="truncate">{s.name}</span>
+                <span className="break-words leading-tight">{s.name}</span>
               </span>
               <span className="font-bold">
                 {pct >= 0 ? "+" : ""}

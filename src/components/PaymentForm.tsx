@@ -127,18 +127,16 @@ export default function PaymentForm({
                 />
               </Field>
             </div>
-            <div className="grid grid-cols-2 gap-2.5">
-              {paidWith}
-              {how}
-            </div>
+            {paidWith}
+            {how}
           </>
         ) : (
           <>
             <div className="grid grid-cols-2 gap-2.5">
               {paidOn}
-              {paidWith}
+              {how}
             </div>
-            {how}
+            {paidWith}
             <Field label="Amount (HKD)" htmlFor="amountHkd" hint="Date, card and payment method above also apply to the rider.">
               <div className="overflow-hidden rounded-xl border border-line">
                 <div className="grid grid-cols-[1fr_8rem] items-center gap-2.5 px-2.5 py-2">

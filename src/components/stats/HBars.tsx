@@ -9,7 +9,7 @@ export default function HBars({ rows }: { rows: { key: string; name: string; val
       {rows.map((r) => {
         const inner = (
           <>
-            <span className="truncate">{r.name}</span>
+            <span className="break-words leading-tight">{r.name}</span>
             <span className="h-3 rounded-r" style={{ width: `${Math.max((r.value / max) * 100, 1)}%`, background: r.color }} />
             <span className="text-right font-bold">{money(Math.round(r.value))}</span>
           </>

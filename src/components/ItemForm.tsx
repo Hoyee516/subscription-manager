@@ -57,14 +57,12 @@ export default function ItemForm({
         <Field label="Vendor" htmlFor="vendor">
           <input id="vendor" name="vendor" required defaultValue={d.vendor} className={inputCls} />
         </Field>
-        <div className="grid grid-cols-2 gap-2.5">
-          <Field label="Group" htmlFor="categoryGroup">
-            <PickOrType id="categoryGroup" name="categoryGroup" options={groups} defaultValue={d.categoryGroup} />
-          </Field>
-          <Field label="Category" htmlFor="category">
-            <PickOrType id="category" name="category" options={categories} defaultValue={d.category} />
-          </Field>
-        </div>
+        <Field label="Group" htmlFor="categoryGroup">
+          <PickOrType id="categoryGroup" name="categoryGroup" options={groups} defaultValue={d.categoryGroup} />
+        </Field>
+        <Field label="Category" htmlFor="category">
+          <PickOrType id="category" name="category" options={categories} defaultValue={d.category} />
+        </Field>
         <Field label="Charged to" htmlFor="paymentMethodId" hint="The card or account this is billed to. Prefills Log payment.">
           <select id="paymentMethodId" name="paymentMethodId" defaultValue={d.paymentMethodId} className={inputCls}>
             <option value="">Not set</option>
