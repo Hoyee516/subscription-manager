@@ -208,7 +208,7 @@ export default function TermFields({
         <input id="amountHkd" name="amountHkd" inputMode="decimal" placeholder="If not billed in HKD" defaultValue={withCommas(d.amountHkd)} onBlur={commaBlur} className={inputCls} />
       </Field>
       <Field label="Term notes" htmlFor="termNotes">
-        <input id="termNotes" name="termNotes" defaultValue={d.notes} className={inputCls} />
+        <textarea id="termNotes" name="termNotes" rows={2} defaultValue={d.notes} className={`${inputCls} py-2.5`} />
       </Field>
     </>
   );

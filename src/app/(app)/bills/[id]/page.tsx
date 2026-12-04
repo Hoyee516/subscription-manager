@@ -191,7 +191,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
                       const line = [months ? `${months}-month contract` : "", hkdText].filter(Boolean).join(" · ");
                       return line ? <p className="text-xs text-muted">{line}</p> : null;
                     })()}
-                    {t.notes && <p className="mt-0.5 text-xs text-muted">{t.notes}</p>}
+                    {t.notes && <p className="mt-0.5 whitespace-pre-line text-xs text-muted">{t.notes}</p>}
                     {t.instalments.map((x, n) => (
                       <p key={x.id} className="mt-0.5 text-xs text-muted">
                         Instalment {n + 1}: <span className="font-bold text-ink">{money(Number(x.amountHkd))}</span> · due {fmtDay(x.dueDate)}

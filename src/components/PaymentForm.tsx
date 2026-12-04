@@ -241,7 +241,7 @@ export default function PaymentForm({
           </div>
         )}
         <Field label="Note" htmlFor="note">
-          <input id="note" name="note" defaultValue={d.note} className={inputCls} />
+          <textarea id="note" name="note" rows={2} defaultValue={d.note} className={`${inputCls} py-2.5`} />
         </Field>
       </Card>
       <button type="submit" disabled={pending} className={btnPrimary}>
